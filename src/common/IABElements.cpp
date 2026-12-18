@@ -1066,13 +1066,13 @@ namespace ImmersiveAudioBitstream
 				isToContinue = iEvenHandler.Handle(iValidationIssue);
 				break;
 			}
+
+			if (!isToContinue)
+			{
+				return isToContinue;
+			}
 		}
 
-        if (!isToContinue)
-        {
-            return isToContinue;
-        }
-        
         // ST2098_2_2018 checks completed, change validation constriant set to kConstraints_set_Cinema_ST429_18_2019
         // Note that ST429_18_2019 is a super set of ST2098_2_2018 and the preceding checks are required to validate
         // bitstream against ST429_18_2019
